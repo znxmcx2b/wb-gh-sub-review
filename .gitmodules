@@ -1,0 +1,3 @@
+[submodule "sub"]
+	path = sub
+	url = https://localhost:8443/sub.git
